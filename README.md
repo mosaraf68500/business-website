@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MS Web Solution – Website (Frontend)
 
-## Getting Started
-
-First, run the development server:
+Agency website with **Next.js 15 (App Router) · TypeScript · Tailwind CSS · framer-motion · lucide-react**.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run build   # all pages are statically pre-rendered
+npm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Pages
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Route | Notes |
+|---|---|
+| `/` | Hero, stats, services, tech stack, products, why-us, portfolio, testimonials, CTA |
+| `/about`, `/contact` | |
+| `/services/{web-development,ui-ux-design,graphics-design,software-development,video-editing,digital-marketing}` | Shared service section components + per-page content in `src/data/services` |
+| `/products/{ecommerce,custom-website,custom-ecommerce,ai-chatbot,landing-page,ecommerce-saas}` | Catalogue in `src/data/products/catalog.ts`; new products use `ProductPageTemplate` + a content file in `src/data/products/` |
+| `/ecommerce-dokan` | Bangla landing page, own chrome (`(landing)` route group) |
+| `/portfolio`, `/portfolio/[slug]` | SSG via `generateStaticParams` |
+| `/book-call` | Multi-step booking with calendar |
+| `/privacy-policy`, `/terms-of-service` | Shared legal layout |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Structure
 
-## Learn More
+See [CONVENTIONS.md](CONVENTIONS.md) for the full folder layout and coding rules. In short:
 
-To learn more about Next.js, take a look at the following resources:
+- `src/app` – thin route files (metadata + section composition)
+- `src/components/{ui,layout,shared,sections/<page>}` – primitives → chrome → reusable blocks → page sections
+- `src/config` – site settings (contact info, socials) and navigation
+- `src/data` – page content and **placeholder data** for DB-backed content
+- `src/types/content.ts` – content models (mirror the original DB tables)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Backend hand-off
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Everything that will come from the backend/dashboard is isolated:
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Content getters** in `src/data/*.ts` (`getPortfolioProjects`, `getTestimonials`,
+  `getTrustedLogos`, `getSiteStats`, `getPricingPlans`) – currently return placeholder data; swap for API calls.
+- **Site settings** in `src/config/site.ts` (`siteSettings`) – email, phone, WhatsApp, socials, office hours.
+- **Forms** (contact, book-call, newsletter, dokan) – client-side validation + simulated submit, marked `TODO(backend)`.

@@ -1,0 +1,48 @@
+/**
+ * Technology / tool / platform logos (SVGs in `public/images/tech`).
+ * Used by the "Our Tech Stack" marquee and the service pages.
+ */
+export const techIcons = {
+  react: "/images/tech/react.svg",
+  nextjs: "/images/tech/nextjs.svg",
+  vue: "/images/tech/vue.svg",
+  angular: "/images/tech/angular.svg",
+  typescript: "/images/tech/typescript.svg",
+  tailwind: "/images/tech/tailwind.svg",
+  nodejs: "/images/tech/nodejs.svg",
+  laravel: "/images/tech/laravel.svg",
+  django: "/images/tech/django.svg",
+  express: "/images/tech/express.svg",
+  python: "/images/tech/python.svg",
+  mysql: "/images/tech/mysql.svg",
+  firebase: "/images/tech/firebase.svg",
+  redis: "/images/tech/redis.svg",
+  sqlite: "/images/tech/sqlite.svg",
+  figma: "/images/tech/figma.svg",
+  sketch: "/images/tech/sketch.svg",
+  adobeXd: "/images/tech/adobeXd.svg",
+  illustrator: "/images/tech/illustrator.svg",
+  photoshop: "/images/tech/photoshop.svg",
+  canva: "/images/tech/canva.svg",
+  aws: "/images/tech/aws.svg",
+  premierePro: "/images/tech/premierePro.svg",
+  afterEffects: "/images/tech/afterEffects.svg",
+  davinciResolve: "/images/tech/davinciResolve.svg",
+  finalCutPro: "/images/tech/finalCutPro.svg",
+  cinema4d: "/images/tech/cinema4d.svg",
+  blender: "/images/tech/blender.svg",
+  facebook: "/images/tech/facebook.svg",
+  instagram: "/images/tech/instagram.svg",
+  google: "/images/tech/google.svg",
+  googleAds: "/images/tech/googleAds.svg",
+  youtube: "/images/tech/youtube.svg",
+  linkedin: "/images/tech/linkedin.svg",
+  tiktok: "/images/tech/tiktok.svg",
+  php: "/images/tech/php.svg",
+  postgresql: "/images/tech/postgresql.svg",
+  mongodb: "/images/tech/mongodb.svg",
+  docker: "/images/tech/docker.svg",
+  graphql: "/images/tech/graphql.svg",
+} as const;
+
+export type TechIconName = keyof typeof techIcons;

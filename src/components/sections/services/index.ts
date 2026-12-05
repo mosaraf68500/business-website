@@ -1,0 +1,10 @@
+export { ServiceCta } from "./service-cta";
+export { ServiceDeliverables } from "./service-deliverables";
+export { ServiceHero } from "./service-hero";
+export { ServiceOfferings } from "./service-offerings";
+export { ServiceProcess } from "./service-process";
+export { ServiceStats } from "./service-stats";
+export { ServiceTools } from "./service-tools";
+export { ServiceWhyUs } from "./service-why-us";
+export { ServiceSectionHeading, ServiceEyebrow } from "./section-heading";
+export { WebTechStack } from "./web-tech-stack";
