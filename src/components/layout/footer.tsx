@@ -27,7 +27,7 @@ function FooterLinkList({ links }: { links: { label: string; href: string }[] })
         <li key={link.label}>
           <Link
             href={link.href}
-            className="text-white/65 hover:text-accent transition-colors flex items-center gap-1 group py-0.5"
+            className="text-white/65 hover:text-accent-bright transition-colors flex items-center gap-1 group py-0.5"
           >
             <ArrowRight size={12} className="opacity-0 group-hover:opacity-100 -ml-4 group-hover:ml-0 transition-all" />
             {link.label}
@@ -84,14 +84,14 @@ export function Footer() {
           <Reveal delay={0.25} className="col-span-2 sm:col-span-1 lg:col-span-3">
             <h4 className="font-heading font-bold text-white mb-5">Get in Touch</h4>
             <div className="space-y-3 text-sm text-white/65 mb-6">
-              <a href={`mailto:${siteSettings.email}`} className="flex items-start gap-3 hover:text-accent transition-colors">
-                <Mail size={16} className="mt-0.5 text-accent flex-shrink-0" />
+              <a href={`mailto:${siteSettings.email}`} className="flex items-start gap-3 hover:text-accent-bright transition-colors">
+                <Mail size={16} className="mt-0.5 text-accent-bright flex-shrink-0" />
                 {siteSettings.email}
               </a>
               <div className="flex items-start gap-3">
-                <Phone size={16} className="mt-0.5 text-accent flex-shrink-0" />
+                <Phone size={16} className="mt-0.5 text-accent-bright flex-shrink-0" />
                 <span>
-                  <a href={telHref} className="hover:text-accent transition-colors">
+                  <a href={telHref} className="hover:text-accent-bright transition-colors">
                     {siteSettings.phone}
                   </a>
                   <span className="block text-xs text-white/50 mt-0.5">
@@ -108,7 +108,7 @@ export function Footer() {
                 </span>
               </div>
               <div className="flex items-start gap-3">
-                <Globe size={16} className="mt-0.5 text-accent flex-shrink-0" />
+                <Globe size={16} className="mt-0.5 text-accent-bright flex-shrink-0" />
                 {siteSettings.addressShort}
               </div>
             </div>

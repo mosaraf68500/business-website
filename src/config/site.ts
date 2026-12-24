@@ -27,7 +27,7 @@ export const siteConfig = {
     "remote IT agency",
     "AI chatbot",
   ],
-  themeColor: "#1e40af",
+  themeColor: "#1f6f64",
 } as const;
 
 export const siteSettings = {

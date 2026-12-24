@@ -33,7 +33,7 @@ function Frame({ children, className }: { children: React.ReactNode; className?:
   return (
     <div
       className={cn(
-        "relative w-full h-full min-h-[320px] overflow-hidden rounded-3xl bg-gradient-to-br from-[#0B1B4D] via-[#0E2A7A] to-primary p-5 sm:p-7 text-white shadow-2xl",
+        "relative w-full h-full min-h-[320px] overflow-hidden rounded-3xl bg-gradient-to-br from-[#0e1c1a] via-[#1f3a36] to-primary p-5 sm:p-7 text-white shadow-2xl",
         className,
       )}
       role="img"
@@ -43,7 +43,7 @@ function Frame({ children, className }: { children: React.ReactNode; className?:
         style={{ backgroundImage: "radial-gradient(circle, white 1px, transparent 1px)", backgroundSize: "22px 22px" }}
         aria-hidden
       />
-      <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-accent/40 blur-3xl" aria-hidden />
+      <div className="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-accent-bright/30 blur-3xl" aria-hidden />
       <div className="relative h-full">{children}</div>
     </div>
   );

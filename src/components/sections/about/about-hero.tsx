@@ -13,7 +13,7 @@ export function AboutHero() {
         <div
           className="absolute inset-0 opacity-[0.03]"
           style={{
-            backgroundImage: "radial-gradient(circle, hsl(215 85% 45%) 1px, transparent 1px)",
+            backgroundImage: "radial-gradient(circle, hsl(var(--accent)) 1px, transparent 1px)",
             backgroundSize: "40px 40px",
           }}
         />

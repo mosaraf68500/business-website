@@ -28,7 +28,7 @@ const GRAVITY = 0.35;
 const DECAY = 0.92;
 const LIFETIME = 180;
 
-export const BRAND_CONFETTI_COLORS = ["hsl(215,85%,45%)", "#ffffff", "hsl(215,85%,65%)"];
+export const BRAND_CONFETTI_COLORS = ["#1f6f64", "#ffffff", "#7fe8cf"];
 
 /** Fires two side cannons continuously for `durationMs`; returns a cleanup fn. */
 export function fireSideCannons(durationMs = 1500, colors = BRAND_CONFETTI_COLORS): () => void {

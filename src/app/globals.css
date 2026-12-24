@@ -3,6 +3,7 @@
 @tailwind utilities;
 
 @layer base {
+  /* Brand colours from the personal portfolio: teal #1f6f64 (primary/accent) and mint #7fe8cf (accent-bright, for dark areas only). */
   :root {
     --background: 0 0% 100%;
     --foreground: 220 25% 10%;
@@ -10,19 +11,20 @@
     --card-foreground: 220 25% 10%;
     --popover: 0 0% 100%;
     --popover-foreground: 220 25% 10%;
-    --primary: 217 91% 50%;
+    --primary: 171.8 56.3% 27.8%;
     --primary-foreground: 0 0% 100%;
     --secondary: 215 25% 95%;
     --secondary-foreground: 220 25% 10%;
     --muted: 220 15% 96%;
     --muted-foreground: 220 10% 45%;
-    --accent: 217 91% 50%;
+    --accent: 171.8 56.3% 27.8%;
+    --accent-bright: 165.7 69.5% 70.4%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
     --border: 220 15% 91%;
     --input: 220 15% 91%;
-    --ring: 217 91% 50%;
+    --ring: 171.8 56.3% 27.8%;
     --radius: 0.75rem;
   }
 
@@ -33,19 +35,20 @@
     --card-foreground: 210 40% 98%;
     --popover: 220 25% 7%;
     --popover-foreground: 210 40% 98%;
-    --primary: 217 91% 55%;
+    --primary: 171.8 56.3% 27.8%;
     --primary-foreground: 0 0% 100%;
     --secondary: 220 25% 15%;
     --secondary-foreground: 210 40% 98%;
     --muted: 220 25% 14%;
     --muted-foreground: 220 20% 65%;
-    --accent: 217 91% 55%;
+    --accent: 171.8 56.3% 27.8%;
+    --accent-bright: 165.7 69.5% 70.4%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 210 40% 98%;
     --border: 220 25% 16%;
     --input: 220 25% 16%;
-    --ring: 217 91% 55%;
+    --ring: 171.8 56.3% 27.8%;
   }
 
   * {

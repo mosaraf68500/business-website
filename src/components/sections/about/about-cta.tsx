@@ -16,7 +16,7 @@ export function AboutCTA() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <div className="absolute inset-0 bg-gradient-to-br from-accent via-primary to-[#0E2A7A]" aria-hidden />
+          <div className="absolute inset-0 bg-gradient-to-br from-accent via-primary to-[#0e1c1a]" aria-hidden />
           <div className="relative z-10 p-10 sm:p-14 md:p-20 text-center">
             <Sparkles size={36} className="text-white/70 mx-auto mb-5" />
             <h2 className="font-heading text-2xl sm:text-3xl md:text-4xl font-bold text-white mb-4">

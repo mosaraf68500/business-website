@@ -9,7 +9,7 @@ import type { ServiceCtaContent } from "@/data/services/types";
 export function ServiceCta({ title, description, primaryLabel }: ServiceCtaContent) {
   return (
     <section className="relative py-16 sm:py-20 lg:py-24 overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-br from-accent via-primary to-[#0E2A7A]" aria-hidden>
+      <div className="absolute inset-0 bg-gradient-to-br from-accent via-primary to-[#0e1c1a]" aria-hidden>
         <div
           className="absolute inset-0 opacity-15"
           style={{ backgroundImage: "radial-gradient(circle, white 1px, transparent 1px)", backgroundSize: "28px 28px" }}

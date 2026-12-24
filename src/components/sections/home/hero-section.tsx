@@ -44,7 +44,7 @@ export async function HeroSection() {
         <div
           className="absolute inset-0 opacity-[0.03]"
           style={{
-            backgroundImage: "radial-gradient(circle, hsl(217 91% 50%) 1px, transparent 1px)",
+            backgroundImage: "radial-gradient(circle, hsl(var(--accent)) 1px, transparent 1px)",
             backgroundSize: "32px 32px",
           }}
         />

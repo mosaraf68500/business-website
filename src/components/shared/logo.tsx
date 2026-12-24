@@ -23,7 +23,7 @@ export function Logo({ variant = "default", className }: LogoProps) {
         aria-hidden
         className={cn(
           "font-heading font-bold leading-none tracking-tight text-base sm:text-lg lg:text-xl",
-          variant === "light" ? "text-white" : "text-[#1F3B9C]",
+          variant === "light" ? "text-white" : "text-foreground",
         )}
       >
         Web <span className={variant === "light" ? "text-white/80" : "text-accent"}>Solution</span>

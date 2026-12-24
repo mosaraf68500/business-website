@@ -25,7 +25,7 @@ export function CTASection({
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          <div className="absolute inset-0 bg-gradient-to-br from-accent via-primary to-[#0E2A7A]" aria-hidden />
+          <div className="absolute inset-0 bg-gradient-to-br from-accent via-primary to-[#0e1c1a]" aria-hidden />
           <div
             className="absolute inset-0 opacity-10"
             style={{
